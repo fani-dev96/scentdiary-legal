@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ScentDiary – Terms of Service</title>
+  <style>
+    :root {
+      --bg: #0f0f1a;
+      --card: #1a1a2e;
+      --accent: #c9a96e;
+      --accent2: #7b5ea7;
+      --text: #e8e0d5;
+      --muted: #9e95a0;
+      --border: #2e2e45;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 0 0 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+      padding: 40px 24px 32px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .logo-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #1c1c3a, #0d0d1f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(201,169,110,0.3);
+    }
+
+    .logo-icon svg { width: 32px; height: 32px; }
+
+    h1 {
+      font-size: 1.7rem;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      font-weight: normal;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 6px;
+      font-style: italic;
+    }
+
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      margin: 28px auto 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      width: fit-content;
+    }
+
+    .lang-btn {
+      padding: 8px 24px;
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      cursor: pointer;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      transition: all 0.2s;
+      font-family: 'Georgia', serif;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0f0f1a;
+      font-weight: bold;
+    }
+
+    .lang-btn:not(.active):hover {
+      background: var(--border);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .lang-content { display: none; }
+    .lang-content.visible { display: block; }
+
+    .effective-date {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    .effective-date strong { color: var(--accent); }
+
+    section { margin-bottom: 36px; }
+
+    h2 {
+      font-size: 1.1rem;
+      color: var(--accent);
+      font-weight: normal;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--text);
+      padding-left: 18px;
+      position: relative;
+      margin-bottom: 6px;
+    }
+
+    ul li::before {
+      content: '◦';
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p { margin-bottom: 0; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .nav-links {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      color: var(--accent);
+      margin: 0 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-area">
+    <div class="logo-icon">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 20 Q8 10, 12 18 Q16 26, 20 14 Q24 4, 28 16"
+              stroke="#c9a96e" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="16" cy="28" r="2" fill="#7b5ea7" opacity="0.7"/>
+      </svg>
+    </div>
+    <h1>ScentDiary</h1>
+  </div>
+  <p class="subtitle">Terms of Service</p>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('it')">🇮🇹 Italiano</button>
+    <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ══════════════ ITALIANO ══════════════ -->
+  <div class="lang-content visible" id="content-it">
+
+    <div class="effective-date">
+      <strong>Data di entrata in vigore:</strong> 27 marzo 2026<br>
+      <strong>Ultimo aggiornamento:</strong> 27 marzo 2026
+    </div>
+
+    <section>
+      <h2>1. Accettazione dei Termini</h2>
+      <p>Scaricando o utilizzando l'app <strong>ScentDiary</strong>, accetti i presenti Termini di Servizio. Se non sei d'accordo con questi termini, ti chiediamo di non utilizzare l'app.</p>
+      <p>Sviluppatore: <strong>Federica Fani</strong> — contatto: <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>2. Descrizione del Servizio</h2>
+      <p>ScentDiary è un'app mobile per Android che consente agli utenti di:</p>
+      <ul>
+        <li>Catalogare e gestire la propria collezione di profumi</li>
+        <li>Tenere una wishlist di fragranze desiderate</li>
+        <li>Annotare note olfattive, prezzi e dettagli personali</li>
+        <li>Visualizzare statistiche sulla propria collezione</li>
+      </ul>
+      <p>L'app è disponibile in versione <strong>gratuita</strong> (fino a 5 fragranze) e <strong>Pro</strong> (collezione illimitata e temi aggiuntivi), acquistabile tramite Google Play.</p>
+    </section>
+
+    <section>
+      <h2>3. Account e Dati</h2>
+      <p>ScentDiary non richiede la creazione di un account. Tutti i dati inseriti sono salvati localmente sul tuo dispositivo. L'utente è responsabile del backup dei propri dati.</p>
+      <div class="highlight-box">
+        <p>⚠️ La disinstallazione dell'app comporta la perdita permanente di tutti i dati salvati. Ti consigliamo di effettuare backup regolari del dispositivo.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Acquisti In-App</h2>
+      <p>L'upgrade alla versione <strong>Pro</strong> è un acquisto una tantum effettuato tramite Google Play Billing. Una volta acquistato:</p>
+      <ul>
+        <li>L'accesso Pro è permanente e non richiede abbonamento</li>
+        <li>Il rimborso è soggetto alla <a href="https://support.google.com/googleplay/answer/2479637" target="_blank">politica di rimborso di Google Play</a></li>
+        <li>L'acquisto è collegato al tuo account Google Play e può essere ripristinato sullo stesso account</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Proprietà Intellettuale</h2>
+      <p>L'app ScentDiary, inclusi design, codice, loghi e contenuti originali, è di proprietà esclusiva di Federica Fani. È vietata la copia, modifica, distribuzione o reverse engineering dell'app senza autorizzazione scritta.</p>
+      <p>I contenuti inseriti dall'utente (nomi di profumi, note, immagini personali) rimangono di proprietà dell'utente.</p>
+    </section>
+
+    <section>
+      <h2>6. Limitazione di Responsabilità</h2>
+      <p>ScentDiary è fornita "così com'è". Lo sviluppatore non è responsabile per:</p>
+      <ul>
+        <li>Perdita di dati causata da disinstallazione, reset del dispositivo o malfunzionamenti</li>
+        <li>Interruzioni del servizio per aggiornamenti o manutenzione</li>
+        <li>Danni indiretti derivanti dall'uso dell'app</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Modifiche ai Termini</h2>
+      <p>Ci riserviamo il diritto di aggiornare questi Termini di Servizio. Le modifiche saranno pubblicate su questa pagina con una nuova data di entrata in vigore. L'uso continuato dell'app dopo le modifiche costituisce accettazione dei nuovi termini.</p>
+    </section>
+
+    <section>
+      <h2>8. Legge Applicabile</h2>
+      <p>I presenti Termini sono regolati dalla legge italiana. Per qualsiasi controversia sarà competente il foro di Roma.</p>
+    </section>
+
+    <section>
+      <h2>9. Contatti</h2>
+      <p>Per domande o segnalazioni:<br>
+      📧 <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <div class="nav-links">
+      <a href="privacy-policy.html">← Privacy Policy</a>
+    </div>
+
+    <footer>
+      © 2026 Federica Fani · ScentDiary · <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a>
+    </footer>
+  </div>
+
+  <!-- ══════════════ ENGLISH ══════════════ -->
+  <div class="lang-content" id="content-en">
+
+    <div class="effective-date">
+      <strong>Effective date:</strong> March 27, 2026<br>
+      <strong>Last updated:</strong> March 27, 2026
+    </div>
+
+    <section>
+      <h2>1. Acceptance of Terms</h2>
+      <p>By downloading or using <strong>ScentDiary</strong>, you agree to these Terms of Service. If you do not agree, please do not use the app.</p>
+      <p>Developer: <strong>Federica Fani</strong> — contact: <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>2. Description of Service</h2>
+      <p>ScentDiary is an Android mobile app that allows users to:</p>
+      <ul>
+        <li>Catalog and manage their personal fragrance collection</li>
+        <li>Maintain a wishlist of desired fragrances</li>
+        <li>Record olfactory notes, prices, and personal details</li>
+        <li>View statistics about their collection</li>
+      </ul>
+      <p>The app is available in a <strong>free</strong> version (up to 5 fragrances) and a <strong>Pro</strong> version (unlimited collection and additional themes), purchasable via Google Play.</p>
+    </section>
+
+    <section>
+      <h2>3. Account and Data</h2>
+      <p>ScentDiary does not require account creation. All data is stored locally on your device. The user is responsible for backing up their own data.</p>
+      <div class="highlight-box">
+        <p>⚠️ Uninstalling the app will permanently delete all saved data. We recommend performing regular device backups.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. In-App Purchases</h2>
+      <p>The upgrade to the <strong>Pro</strong> version is a one-time purchase made through Google Play Billing. Once purchased:</p>
+      <ul>
+        <li>Pro access is permanent and does not require a subscription</li>
+        <li>Refunds are subject to <a href="https://support.google.com/googleplay/answer/2479637" target="_blank">Google Play's refund policy</a></li>
+        <li>The purchase is linked to your Google Play account and can be restored on the same account</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Intellectual Property</h2>
+      <p>The ScentDiary app, including its design, code, logos, and original content, is the exclusive property of Federica Fani. Copying, modifying, distributing, or reverse engineering the app without written permission is prohibited.</p>
+      <p>Content entered by the user (fragrance names, notes, personal images) remains the property of the user.</p>
+    </section>
+
+    <section>
+      <h2>6. Limitation of Liability</h2>
+      <p>ScentDiary is provided "as is". The developer is not liable for:</p>
+      <ul>
+        <li>Data loss caused by uninstallation, device reset, or malfunction</li>
+        <li>Service interruptions due to updates or maintenance</li>
+        <li>Indirect damages arising from use of the app</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Changes to Terms</h2>
+      <p>We reserve the right to update these Terms of Service. Changes will be posted on this page with a new effective date. Continued use of the app after changes constitutes acceptance of the new terms.</p>
+    </section>
+
+    <section>
+      <h2>8. Governing Law</h2>
+      <p>These Terms are governed by Italian law. Any disputes shall be subject to the jurisdiction of the courts of Rome, Italy.</p>
+    </section>
+
+    <section>
+      <h2>9. Contact</h2>
+      <p>For questions or reports:<br>
+      📧 <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <div class="nav-links">
+      <a href="privacy-policy.html">← Privacy Policy</a>
+    </div>
+
+    <footer>
+      © 2026 Federica Fani · ScentDiary · <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a>
+    </footer>
+  </div>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('visible'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('content-' + lang).classList.add('visible');
+    document.querySelector('[onclick="setLang(\'' + lang + '\')"]').classList.add('active');
+  }
+</script>
+
+</body>
+</html>
