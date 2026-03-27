@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ScentDiary – Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f0f1a;
+      --card: #1a1a2e;
+      --accent: #c9a96e;
+      --accent2: #7b5ea7;
+      --text: #e8e0d5;
+      --muted: #9e95a0;
+      --border: #2e2e45;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 0 0 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+      padding: 40px 24px 32px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .logo-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #1c1c3a, #0d0d1f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(201,169,110,0.3);
+    }
+
+    .logo-icon svg { width: 32px; height: 32px; }
+
+    h1 {
+      font-size: 1.7rem;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      font-weight: normal;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 6px;
+      font-style: italic;
+    }
+
+    /* Language toggle */
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      margin: 28px auto 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      width: fit-content;
+    }
+
+    .lang-btn {
+      padding: 8px 24px;
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      cursor: pointer;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      transition: all 0.2s;
+      font-family: 'Georgia', serif;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0f0f1a;
+      font-weight: bold;
+    }
+
+    .lang-btn:not(.active):hover {
+      background: var(--border);
+      color: var(--text);
+    }
+
+    /* Content */
+    .container {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .lang-content { display: none; }
+    .lang-content.visible { display: block; }
+
+    .effective-date {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    .effective-date strong { color: var(--accent); }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      color: var(--accent);
+      font-weight: normal;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--text);
+      padding-left: 18px;
+      position: relative;
+      margin-bottom: 6px;
+    }
+
+    ul li::before {
+      content: '◦';
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p { margin-bottom: 0; }
+
+    .no-collect {
+      border-left: 3px solid #4caf7d;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-area">
+    <div class="logo-icon">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 20 Q8 10, 12 18 Q16 26, 20 14 Q24 4, 28 16"
+              stroke="#c9a96e" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="16" cy="28" r="2" fill="#7b5ea7" opacity="0.7"/>
+      </svg>
+    </div>
+    <h1>ScentDiary</h1>
+  </div>
+  <p class="subtitle">Privacy Policy</p>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('it')">🇮🇹 Italiano</button>
+    <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ══════════════ ITALIANO ══════════════ -->
+  <div class="lang-content visible" id="content-it">
+
+    <div class="effective-date">
+      <strong>Data di entrata in vigore:</strong> 27 marzo 2026<br>
+      <strong>Ultimo aggiornamento:</strong> 27 marzo 2026
+    </div>
+
+    <section>
+      <h2>1. Introduzione</h2>
+      <p>Benvenuta/o in <strong>ScentDiary</strong>, l'app per tracciare e gestire la tua collezione di profumi. Questa Privacy Policy descrive come trattiamo le informazioni all'interno dell'app.</p>
+      <p>Sviluppatore: <strong>Federica Fani</strong> — contatto: <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>2. Dati raccolti</h2>
+
+      <div class="highlight-box no-collect">
+        <p>✅ <strong>ScentDiary non raccoglie, non trasmette e non condivide alcun dato personale.</strong> Tutti i dati inseriti nell'app rimangono esclusivamente sul tuo dispositivo.</p>
+      </div>
+
+      <p>I dati che inserisci nell'app (nome dei profumi, note olfattive, prezzi, link, immagini, wishlist) sono salvati localmente sul tuo dispositivo e non vengono mai inviati a server esterni.</p>
+    </section>
+
+    <section>
+      <h2>3. Dati di terze parti</h2>
+      <p>ScentDiary può integrarsi con i seguenti servizi di terze parti per funzionalità opzionali:</p>
+      <ul>
+        <li><strong>Google Play Billing</strong> — per l'acquisto in-app della versione Pro. Google gestisce il pagamento secondo la propria <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>.</li>
+      </ul>
+      <p>Non utilizziamo analytics, tracker pubblicitari o SDK di profilazione.</p>
+    </section>
+
+    <section>
+      <h2>4. Permessi richiesti</h2>
+      <p>L'app può richiedere i seguenti permessi del dispositivo:</p>
+      <ul>
+        <li><strong>Accesso allo storage</strong> — per salvare le immagini dei profumi nella tua libreria (solo se scegli di aggiungere foto).</li>
+      </ul>
+      <p>Nessun permesso viene usato per raccogliere dati personali o di utilizzo.</p>
+    </section>
+
+    <section>
+      <h2>5. Sicurezza dei dati</h2>
+      <p>Poiché i dati rimangono esclusivamente sul dispositivo, la sicurezza è affidata alle protezioni native del tuo sistema operativo Android. Ti consigliamo di mantenere attivo il blocco schermo e di effettuare backup regolari del dispositivo.</p>
+    </section>
+
+    <section>
+      <h2>6. Bambini e minori</h2>
+      <p>ScentDiary non è destinata a bambini di età inferiore ai 13 anni e non raccoglie consapevolmente dati da minori.</p>
+    </section>
+
+    <section>
+      <h2>7. Modifiche alla Privacy Policy</h2>
+      <p>Eventuali aggiornamenti a questa Privacy Policy saranno pubblicati su questa pagina con una nuova data di entrata in vigore. Per modifiche significative, verrà mostrata una notifica all'interno dell'app.</p>
+    </section>
+
+    <section>
+      <h2>8. Contatti</h2>
+      <p>Per qualsiasi domanda relativa alla privacy, puoi scrivere a:<br>
+      📧 <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <footer>
+      © 2026 Federica Fani · ScentDiary · <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a>
+    </footer>
+  </div>
+
+  <!-- ══════════════ ENGLISH ══════════════ -->
+  <div class="lang-content" id="content-en">
+
+    <div class="effective-date">
+      <strong>Effective date:</strong> March 27, 2026<br>
+      <strong>Last updated:</strong> March 27, 2026
+    </div>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p>Welcome to <strong>ScentDiary</strong>, the app for tracking and managing your fragrance collection. This Privacy Policy describes how we handle information within the app.</p>
+      <p>Developer: <strong>Federica Fani</strong> — contact: <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>2. Data We Collect</h2>
+
+      <div class="highlight-box no-collect">
+        <p>✅ <strong>ScentDiary does not collect, transmit, or share any personal data.</strong> All data you enter in the app stays exclusively on your device.</p>
+      </div>
+
+      <p>The data you enter (fragrance names, olfactory notes, prices, links, images, wishlist) is saved locally on your device and is never sent to external servers.</p>
+    </section>
+
+    <section>
+      <h2>3. Third-Party Services</h2>
+      <p>ScentDiary may integrate with the following third-party services for optional features:</p>
+      <ul>
+        <li><strong>Google Play Billing</strong> — for in-app purchase of the Pro version. Google processes payments according to their own <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>.</li>
+      </ul>
+      <p>We do not use analytics, advertising trackers, or profiling SDKs.</p>
+    </section>
+
+    <section>
+      <h2>4. Permissions Requested</h2>
+      <p>The app may request the following device permissions:</p>
+      <ul>
+        <li><strong>Storage access</strong> — to save fragrance images from your gallery (only if you choose to add photos).</li>
+      </ul>
+      <p>No permission is used to collect personal or usage data.</p>
+    </section>
+
+    <section>
+      <h2>5. Data Security</h2>
+      <p>Since all data remains exclusively on your device, security relies on the native protections of your Android operating system. We recommend keeping your screen lock active and performing regular device backups.</p>
+    </section>
+
+    <section>
+      <h2>6. Children's Privacy</h2>
+      <p>ScentDiary is not directed at children under the age of 13, and we do not knowingly collect data from minors.</p>
+    </section>
+
+    <section>
+      <h2>7. Changes to This Policy</h2>
+      <p>Any updates to this Privacy Policy will be posted on this page with a new effective date. For significant changes, a notification will be displayed within the app.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact Us</h2>
+      <p>For any privacy-related questions, you can reach us at:<br>
+      📧 <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a></p>
+    </section>
+
+    <footer>
+      © 2026 Federica Fani · ScentDiary · <a href="mailto:federica.fani96@gmail.com">federica.fani96@gmail.com</a>
+    </footer>
+  </div>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('visible'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('content-' + lang).classList.add('visible');
+    document.querySelector('[onclick="setLang(\'' + lang + '\')"]').classList.add('active');
+  }
+</script>
+
+</body>
+</html>
